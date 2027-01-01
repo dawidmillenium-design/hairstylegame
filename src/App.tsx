@@ -1794,10 +1794,11 @@ export default function App() {
           <button
             onClick={() => setSoundEnabled(value => !value)}
             aria-pressed={soundEnabled}
-            className={`arcade-button px-4 py-3 rounded-xl font-mono text-sm font-bold ${
+            aria-label="Sound"
+            className={`arcade-button focus-visible:outline-4 focus-visible:outline-offset-2 focus-visible:outline-yellow-300 px-4 py-3 rounded-xl font-mono text-sm font-bold ${
               soundEnabled
-                ? 'bg-green-600 text-white hover:bg-green-500'
-                : 'bg-gray-700 text-gray-400 hover:bg-gray-600'
+                ? 'bg-green-800 text-white hover:bg-green-900'
+                : 'bg-gray-700 text-white hover:bg-gray-800'
             }`}
           >
             {soundEnabled ? '🔊 Sound ON' : '🔇 Sound OFF'}
